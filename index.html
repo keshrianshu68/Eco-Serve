@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Eco Serve delivers water cups, coffee cups, cold drink cups, disposable plates, banana leaf plates, wooden spoons, napkins, food containers, catering essentials, and party supplies in just 10 minutes.">
+  <meta name="keywords" content="Eco Serve, party supplies, disposable crockery, water cups, coffee cups, cold drink cups, banana leaf plates, catering essentials, disposable plates, bulk orders">
+  <meta name="theme-color" content="#138a36">
+  <title>Eco Serve | Party Supplies Delivered in 10 Minutes</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://source.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="top">
+    <nav class="nav-shell" aria-label="Primary navigation">
+      <a class="brand" href="#top" aria-label="Eco Serve home">
+        <img class="brand-logo" src="eco-serve-logo.jpeg" alt="Eco Serve logo">
+        <span>
+          <strong>Eco Serve</strong>
+          <small>Everything You Need for Every Celebration</small>
+        </span>
+      </a>
+      <div class="search-wrap">
+        <span aria-hidden="true">⌕</span>
+        <input id="siteSearch" type="search" placeholder="Search cups, plates, napkins..." aria-label="Search products">
+      </div>
+      <div class="nav-actions">
+        <a class="icon-btn" href="#categories" aria-label="Explore categories">▦</a>
+        <button class="icon-btn" id="wishlistButton" type="button" aria-label="Open wishlist">♡</button>
+        <button class="cart-button" id="cartButton" type="button" aria-label="Open cart">
+          <span>Cart</span>
+          <strong id="cartCount">0</strong>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow">Eco-friendly party essentials • 10 minute delivery</p>
+        <h1>Party Supplies Delivered in Just 10 Minutes</h1>
+        <p class="hero-sub">Order water cups, coffee cups, cold drink cups, banana leaf plates, wooden spoons, napkins, catering essentials and more with lightning-fast delivery.</p>
+        <div class="hero-ctas">
+          <a class="btn primary" href="#featured">Shop Now</a>
+          <a class="btn secondary" href="#categories">Explore Categories</a>
+        </div>
+        <div class="badges" aria-label="Delivery benefits">
+          <span>✓ 10 Minute Delivery</span>
+          <span>✓ Eco-Friendly Products</span>
+          <span>✓ Bulk Order Available</span>
+          <span>✓ Best Wholesale Prices</span>
+        </div>
+      </div>
+      <div class="hero-visual reveal">
+        <div class="hero-img-wrapper">
+          <img class="hero-main-img" src="assets/paper-cups-pack.jpeg" alt="Eco Serve Coffee Cups 250ml Pack of 100 - 100% Compostable">
+          <div class="hero-product-badges">
+            <span class="hpb hpb-orange">Pack of 100</span>
+            <span class="hpb hpb-green">250 ml</span>
+            <span class="hpb hpb-white">🌿 Compostable</span>
+          </div>
+        </div>
+        <div class="delivery-card">
+          <strong>10 min</strong>
+          <span>Average delivery</span>
+        </div>
+        <div class="floating-product one">
+          <img src="assets/spoons.jpeg" alt="Wooden spoons">
+          <span>Wooden Spoons</span>
+        </div>
+        <div class="floating-product two">
+          <img src="assets/party-decor-collection.jpeg" alt="Eco Serve Party Decor Collection">
+          <span>Party Decor</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-strip" aria-label="Mobile app style shopping features">
+      <button type="button" data-filter="all">Smart Filters</button>
+      <button type="button" data-quick="reorder">Quick Reorder</button>
+      <button type="button" data-drawer="wishlist">Wishlist</button>
+      <button type="button" data-drawer="cart">Cart Drawer</button>
+      <button type="button" data-track="live">Live Delivery Tracking</button>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <p class="eyebrow">Shop by need</p>
+        <h2>Product Categories</h2>
+      </div>
+      <div class="category-grid" id="categoryGrid"></div>
+    </section>
+
+    <section class="section product-section" id="featured">
+      <div class="section-heading split">
+        <div>
+          <p class="eyebrow">Flipkart-style deals</p>
+          <h2>Featured Products</h2>
+        </div>
+        <div class="filter-pills" id="filterPills" aria-label="Product filters">
+          <button class="active" type="button" data-category="all">All</button>
+          <button type="button" data-category="Cups">Cups</button>
+          <button type="button" data-category="Plates">Plates</button>
+          <button type="button" data-category="Cutlery">Cutlery</button>
+          <button type="button" data-category="Bulk">Bulk</button>
+        </div>
+      </div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section sugarcane-section" id="sugarcane-plates">
+      <div class="sugarcane-media">
+        <img src="assets/plates.jpeg" alt="Eco Serve compostable disposable plates">
+      </div>
+      <div class="sugarcane-copy">
+        <p class="eyebrow">Compostable plateware</p>
+        <h2>Sugarcane Pulp Plates</h2>
+        <p>Strong bagasse plates made from sugarcane fibre for meals, catering counters, office events and eco-conscious parties.</p>
+        <div class="sugarcane-points">
+          <span>Microwave friendly</span>
+          <span>Leak resistant</span>
+          <span>Sturdy for meals</span>
+          <span>Bulk packs available</span>
+        </div>
+        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20Sugarcane%20Pulp%20Plates." target="_blank" rel="noopener">Order Sugarcane Plates</a>
+      </div>
+    </section>
+
+    <section class="section sugarcane-section banana-leaf-section" id="banana-leaf-plates">
+      <div class="sugarcane-media">
+        <img src="assets/product-banana-leaf-plates-packet.png" alt="Eco Serve banana leaf plates packet">
+      </div>
+      <div class="sugarcane-copy">
+        <p class="eyebrow">Natural leaf plateware</p>
+        <h2>Banana Leaf Plates</h2>
+        <p>Traditional banana leaf-style plates for thali meals, festive counters, catering service, and eco-friendly food presentation.</p>
+        <div class="sugarcane-points">
+          <span>Natural leaf look</span>
+          <span>Great for thali meals</span>
+          <span>Festive presentation</span>
+          <span>Bulk packs available</span>
+        </div>
+        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20Banana%20Leaf%20Plates." target="_blank" rel="noopener">Order Banana Leaf Plates</a>
+      </div>
+    </section>
+
+    <!-- Promo Banners: Coffee Cups + Party Decor -->
+    <section class="promo-section">
+      <div class="promo-grid">
+
+        <div class="promo-card promo-cups" onclick="document.querySelector('#featured').scrollIntoView({behavior:'smooth'}); document.querySelector('[data-category=\'Cups\']').click();" role="button" tabindex="0" aria-label="Shop Coffee Cups">
+          <div class="promo-text">
+            <span class="promo-eyebrow">⚡ Best Seller</span>
+            <h3>Coffee Cups</h3>
+            <p>250ml · Pack of 100<br>100% Compostable & Plastic Free</p>
+            <span class="promo-cta">Shop Now →</span>
+          </div>
+          <img src="assets/paper-cups-pack.jpeg" alt="Eco Serve Coffee Cups 250ml Pack of 100" class="promo-img">
+        </div>
+
+        <div class="promo-card promo-party" onclick="document.querySelector('#featured').scrollIntoView({behavior:'smooth'}); document.querySelector('[data-filter=\'all\']').click();" role="button" tabindex="0" aria-label="Shop Party Decor Collection">
+          <div class="promo-text">
+            <span class="promo-eyebrow">🎉 New Collection</span>
+            <h3>Party Decor</h3>
+            <p>Celebrate Green,<br>Celebrate Better!</p>
+            <span class="promo-cta">Explore Now →</span>
+          </div>
+          <img src="assets/party-decor-collection.jpeg" alt="Eco Serve Party Decor Collection" class="promo-img promo-img-party">
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section why">
+      <div class="section-heading">
+        <p class="eyebrow">Built for celebrations</p>
+        <h2>Why Choose Eco Serve</h2>
+      </div>
+      <div class="icon-grid">
+        <article><span>⚡</span><h3>10 Minute Delivery</h3><p>Instant dispatch for urgent party and catering needs.</p></article>
+        <article><span>♻</span><h3>Eco-Friendly Products</h3><p>Paper, wooden and compostable options for thoughtful events.</p></article>
+        <article><span>★</span><h3>Premium Quality</h3><p>Durable, food-safe supplies selected for daily commercial use.</p></article>
+        <article><span>₹</span><h3>Affordable Pricing</h3><p>Great retail deals with wholesale value on larger quantities.</p></article>
+        <article><span>▤</span><h3>Bulk Order Support</h3><p>Fast quotations and planned supply for repeat buyers.</p></article>
+        <article><span>✓</span><h3>Trusted by Caterers</h3><p>Reliable stock for caterers, food vendors and event teams.</p></article>
+      </div>
+    </section>
+
+    <section class="delivery-banner">
+      <div>
+        <p class="eyebrow">Express delivery desk</p>
+        <h2>Need Party Supplies Urgently?</h2>
+        <p>Get Your Order Delivered Within 10 Minutes</p>
+        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20need%20party%20supplies%20urgently." target="_blank" rel="noopener">Order on WhatsApp</a>
+      </div>
+      <div class="banner-art" aria-label="Delivery bike and product packaging graphic">
+        <div class="bike">🏍</div>
+        <img src="assets/container.jpeg" alt="Packed Eco Serve food containers and delivery packaging">
+      </div>
+    </section>
+
+    <section class="custom-branding" id="bulk">
+      <div class="custom-branding-inner">
+        <div class="custom-branding-hero">
+          <div class="custom-branding-copy">
+            <p class="eyebrow">Custom branding and bulk orders</p>
+            <h2>Customize Your Eco-Friendly Packaging</h2>
+            <p class="custom-subtitle">Turn everyday packaging into your brand's identity. We offer premium custom printing for businesses of every size.</p>
+            <p class="custom-description">Personalize your disposable products with your company logo, brand colors, slogan, QR codes, and custom artwork. Whether you own a cafe, restaurant, cloud kitchen, juice bar, catering service, hotel, bakery, corporate office, or event business, EcoServe helps you create premium, eco-friendly packaging that leaves a lasting impression.</p>
+            <div class="custom-hero-actions">
+              <a class="btn primary" href="#bulkForm">Get a Free Custom Quote</a>
+              <a class="btn secondary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20to%20talk%20to%20a%20packaging%20expert%20about%20custom%20branding." target="_blank" rel="noopener">Talk to Our Packaging Expert</a>
+            </div>
+          </div>
+          <div class="branding-preview" aria-label="EcoServe custom printed packaging mockup">
+            <div class="preview-card main">
+              <img src="assets/paper-cups-pack.jpeg" alt="Custom printed EcoServe coffee cup mockup">
+              <span class="print-mark">EcoServe</span>
+              <span class="print-line">Fresh. Green. Yours.</span>
+            </div>
+            <div class="preview-card floating top">
+              <img src="assets/food-container-packet.png" alt="Custom printed food container mockup">
+              <span class="print-mark small">Cafe Leaf</span>
+            </div>
+            <div class="preview-card floating bottom">
+              <img src="assets/sugarcane-pulp-plates-packet.png" alt="Custom printed sugarcane bagasse plate mockup">
+              <span class="mock-qr" aria-hidden="true"></span>
+            </div>
+          </div>
+        </div>
+
+        <div class="custom-section-head">
+          <div>
+            <p class="eyebrow">Brand-ready products</p>
+            <h3>Showcase Products</h3>
+          </div>
+          <p>Elegant mockups for cups, plates, containers, cutlery, napkins, and complete catering kits.</p>
+        </div>
+
+        <div class="custom-product-grid">
+          <article class="custom-product-card"><img src="assets/cups.jpeg" alt="Custom branded paper water cups"><span>Paper Water Cups</span><strong>Logo + QR print</strong></article>
+          <article class="custom-product-card"><img src="assets/paper-cups-pack.jpeg" alt="Custom branded coffee cups"><span>Coffee Cups</span><strong>Cafe sleeve design</strong></article>
+          <article class="custom-product-card"><img src="assets/cups.jpeg" alt="Custom branded mocktail and cold drink cups"><span>Mocktail & Cold Drink Cups</span><strong>Vibrant color bands</strong></article>
+          <article class="custom-product-card"><img src="assets/heavy-duty-paper-plates-packet.png" alt="Custom branded paper plates"><span>Paper Plates</span><strong>Center logo print</strong></article>
+          <article class="custom-product-card"><img src="assets/sugarcane-pulp-plates-packet.png" alt="Custom branded sugarcane bagasse plates"><span>Sugarcane Bagasse Plates</span><strong>Eco badge artwork</strong></article>
+          <article class="custom-product-card"><img src="assets/product-banana-leaf-plates-packet.png" alt="Custom branded banana leaf plates"><span>Banana Leaf Plates</span><strong>Festive leaf finish</strong></article>
+          <article class="custom-product-card"><img src="assets/serving-bowls-packet.png" alt="Custom branded disposable bowls"><span>Disposable Bowls</span><strong>Premium rim print</strong></article>
+          <article class="custom-product-card"><img src="assets/food-container-packet.png" alt="Custom branded food containers"><span>Food Containers</span><strong>Takeaway label design</strong></article>
+          <article class="custom-product-card"><img src="assets/wooden-spoons-packet.png" alt="Custom branded wooden spoons"><span>Wooden Spoons</span><strong>Handle stamp</strong></article>
+          <article class="custom-product-card"><img src="assets/wooden-forks-packet.png" alt="Custom branded wooden forks"><span>Wooden Forks</span><strong>Natural logo mark</strong></article>
+          <article class="custom-product-card"><img src="assets/soft-napkins-packet.png" alt="Custom branded tissue rolls and paper napkins"><span>Tissue Rolls & Paper Napkins</span><strong>Slogan print</strong></article>
+          <article class="custom-product-card"><img src="assets/catering-essential-combo-kit.png" alt="Custom branded catering essentials"><span>Catering Essentials</span><strong>Event kit branding</strong></article>
+          <article class="custom-product-card"><img src="assets/container.jpeg" alt="Custom branded eco-friendly packaging accessories"><span>Eco-friendly Packaging Accessories</span><strong>Complete brand set</strong></article>
+        </div>
+
+        <div class="custom-features-grid">
+          <article><span aria-hidden="true">&#10003;</span><strong>Custom Logo Printing</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>Premium Food-Grade Materials</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>Compostable & Eco-Friendly Products</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>Vibrant High-Quality Printing</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>Bulk Order Discounts</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>Fast Manufacturing & Delivery</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>Low Minimum Order Quantity (MOQ)</strong></article>
+          <article><span aria-hidden="true">&#10003;</span><strong>PAN India Shipping</strong></article>
+        </div>
+
+        <div class="custom-quote-panel">
+          <div class="custom-cta-banner">
+            <p class="eyebrow">Premium packaging desk</p>
+            <h3>Ready to Build Your Brand?</h3>
+            <p>Get custom printed eco-friendly packaging designed specifically for your business.</p>
+            <div class="custom-hero-actions">
+              <a class="btn primary" href="#bulkForm">Get a Free Custom Quote</a>
+              <a class="btn secondary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20to%20talk%20to%20a%20packaging%20expert%20about%20custom%20branding." target="_blank" rel="noopener">Talk to Our Packaging Expert</a>
+            </div>
+          </div>
+          <form class="enquiry-form custom-form" id="bulkForm">
+            <label>Name<input required name="name" autocomplete="name"></label>
+            <label>Mobile Number<input required name="mobile" inputmode="tel" autocomplete="tel"></label>
+            <label>Business Name<input name="business" autocomplete="organization"></label>
+            <label>Required Products<input required name="products" placeholder="Coffee cups, plates, containers..."></label>
+            <label>Quantity<input required name="quantity" inputmode="numeric" placeholder="Example: 5000 pcs"></label>
+            <label>Branding Details<textarea name="customization" rows="3" placeholder="Logo, colors, slogan, QR code, artwork style..."></textarea></label>
+            <button class="btn primary" type="submit">Get a Free Custom Quote</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-heading">
+        <p class="eyebrow">Loved locally</p>
+        <h2>Customer Reviews</h2>
+      </div>
+      <div class="reviews">
+        <article>
+          <img src="https://source.unsplash.com/120x120/?indian-business-owner,portrait" alt="Customer profile" onerror="this.onerror=null;this.src='https://placehold.co/120x120/e8f7ec/138a36?text=RM';">
+          <div><strong>Rohit Mehra</strong><span>★★★★★</span><p>Eco Serve saved our office event. Cups, plates and tissues arrived quickly and the quality felt premium.</p></div>
+        </article>
+        <article>
+          <img src="https://source.unsplash.com/120x120/?woman-event-planner,portrait" alt="Customer profile" onerror="this.onerror=null;this.src='https://placehold.co/120x120/e8f7ec/138a36?text=AK';">
+          <div><strong>Ananya Kapoor</strong><span>★★★★★</span><p>Great wholesale pricing for wedding functions. The bulk support team understood exactly what we needed.</p></div>
+        </article>
+        <article>
+          <img src="https://source.unsplash.com/120x120/?restaurant-owner,portrait" alt="Customer profile" onerror="this.onerror=null;this.src='https://placehold.co/120x120/e8f7ec/138a36?text=SK';">
+          <div><strong>Sameer Khan</strong><span>★★★★☆</span><p>Reliable stock for containers and wooden cutlery. The quick reorder flow is perfect for my food counter.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="tracking-panel" id="tracking">
+      <div>
+        <p class="eyebrow">Order Status Updates</p>
+        <h2>Live Delivery Tracking</h2>
+      </div>
+      <ol>
+        <li class="done">Order confirmed</li>
+        <li class="done">Packed at Eco Serve hub</li>
+        <li class="active">Rider is 4 minutes away</li>
+        <li>Delivered</li>
+      </ol>
+    </section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer" aria-label="Shopping cart" aria-hidden="true">
+    <div class="drawer-head">
+      <strong>Your Cart</strong>
+      <button class="icon-btn" id="closeCart" type="button" aria-label="Close cart">×</button>
+    </div>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">₹0</strong>
+    </div>
+    <a class="btn primary full" id="whatsappCheckout" href="https://wa.me/919999999999" target="_blank" rel="noopener">Checkout on WhatsApp</a>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <section class="chatbot" id="ecoChatbot" aria-label="Eco Serve AI Assistant">
+    <button class="chatbot-toggle" id="chatbotToggle" type="button" aria-expanded="false" aria-controls="chatbotPanel">
+      <span aria-hidden="true">AI</span>
+      <strong>Ask Eco Serve</strong>
+    </button>
+    <div class="chatbot-panel" id="chatbotPanel" role="dialog" aria-labelledby="chatbotTitle" aria-hidden="true">
+      <div class="chatbot-head">
+        <div>
+          <small>Eco Serve AI Assistant</small>
+          <strong id="chatbotTitle">How can I help you today?</strong>
+        </div>
+        <button class="icon-btn" id="chatbotClose" type="button" aria-label="Close Eco Serve AI Assistant">&times;</button>
+      </div>
+      <div class="chatbot-messages" id="chatbotMessages" aria-live="polite"></div>
+      <div class="chatbot-quick" aria-label="Quick chat options">
+        <button type="button" data-chat-prompt="Find products for my event">Find products</button>
+        <button type="button" data-chat-prompt="I need bulk order pricing">Bulk pricing</button>
+        <button type="button" data-chat-prompt="Can I customize products with my logo?">Customization</button>
+        <button type="button" data-chat-prompt="Tell me about delivery information">Delivery info</button>
+        <button type="button" data-chat-prompt="Suggest sustainable packaging solutions">Sustainable packaging</button>
+      </div>
+      <form class="chatbot-form" id="chatbotForm">
+        <input id="chatbotInput" name="message" type="text" autocomplete="off" placeholder="Ask about cups, plates, bulk orders..." aria-label="Message Eco Serve AI Assistant">
+        <button class="btn primary" type="submit">Send</button>
+      </form>
+    </div>
+  </section>
+
+  <a class="whatsapp-float" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp">WhatsApp</a>
+
+  <footer class="footer">
+    <div>
+      <a class="brand footer-brand" href="#top"><img class="brand-logo footer-logo" src="eco-serve-logo.jpeg" alt="Eco Serve logo"><strong>Eco Serve</strong></a>
+      <p>Everything You Need for Every Celebration</p>
+    </div>
+    <div class="footer-links">
+      <a href="#top">About Eco Serve</a>
+      <a href="tel:+919999999999">Contact Us</a>
+      <a href="#bulk">Bulk Orders</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Refund Policy</a>
+    </div>
+    <div class="socials">
+      <a href="#" aria-label="Instagram">Instagram</a>
+      <a href="#" aria-label="Facebook">Facebook</a>
+      <a href="#" aria-label="YouTube">YouTube</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
