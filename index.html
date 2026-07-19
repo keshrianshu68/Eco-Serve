@@ -24,8 +24,14 @@
       <div class="search-wrap">
         <span aria-hidden="true">⌕</span>
         <input id="siteSearch" type="search" placeholder="Search cups, plates, napkins..." aria-label="Search products">
+        <button class="search-tool" id="voiceSearch" type="button" aria-label="Search by voice" title="Voice search">&#127908;</button>
+        <button class="search-tool" id="imageSearchButton" type="button" aria-label="Search using a product image" title="Image search">&#128247;</button>
+        <input class="sr-only" id="imageSearchInput" type="file" accept="image/*" aria-label="Upload a product image for search">
+        <div class="search-suggestions" id="searchSuggestions" role="listbox" aria-label="Search suggestions"></div>
       </div>
       <div class="nav-actions">
+        <button class="account-button" id="accountButton" type="button"><span>&#128100;</span><span><small>Hello, sign in</small><strong>Account</strong></span></button>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Toggle dark mode" title="Toggle dark mode">&#9790;</button>
         <a class="icon-btn" href="#categories" aria-label="Explore categories">▦</a>
         <button class="icon-btn" id="wishlistButton" type="button" aria-label="Open wishlist">♡</button>
         <button class="cart-button" id="cartButton" type="button" aria-label="Open cart">
@@ -99,19 +105,42 @@
           <p class="eyebrow">Flipkart-style deals</p>
           <h2>Featured Products</h2>
         </div>
-        <div class="filter-pills" id="filterPills" aria-label="Product filters">
-          <button class="active" type="button" data-category="all">All</button>
-          <button type="button" data-category="Cups">Cups</button>
-          <button type="button" data-category="Plates">Plates</button>
-          <button type="button" data-category="Cutlery">Cutlery</button>
-          <button type="button" data-category="Bulk">Bulk</button>
+        <div class="product-filter-menu" id="productFilterMenu">
+          <button class="filter-menu-toggle" id="filterMenuToggle" type="button" aria-expanded="false" aria-controls="filterPills">
+            <span class="burger-icon" aria-hidden="true"><i></i><i></i><i></i></span>
+            <span>Filter products</span>
+          </button>
+          <div class="filter-pills" id="filterPills" aria-label="Product filters">
+            <button class="active" type="button" data-category="all">All</button>
+            <button type="button" data-category="Cups">Cups</button>
+            <button type="button" data-category="Plates">Plates</button>
+            <button type="button" data-category="Cutlery">Cutlery</button>
+            <button type="button" data-category="Bulk">Bulk</button>
+          </div>
         </div>
+      </div>
+      <div class="advanced-filters" aria-label="Advanced product filters">
+        <label>Price<select id="priceFilter"><option value="all">Any price</option><option value="199">Under &#8377;200</option><option value="299">Under &#8377;300</option><option value="500">Under &#8377;500</option></select></label>
+        <label>Rating<select id="ratingFilter"><option value="0">Any rating</option><option value="4.8">4.8+ stars</option><option value="4.6">4.6+ stars</option></select></label>
+        <label>Material<select id="materialFilter"><option value="all">Any material</option><option value="paper">Paper</option><option value="wooden">Wooden</option><option value="sugarcane">Sugarcane fibre</option><option value="banana-leaf">Banana leaf</option></select></label>
+        <label>Capacity<select id="capacityFilter"><option value="all">Any capacity</option><option value="250">250 ml</option><option value="500">500 ml</option><option value="750">750 ml</option></select></label>
+        <label>Sort<select id="sortProducts"><option value="recommended">Recommended</option><option value="price-low">Price: low to high</option><option value="price-high">Price: high to low</option><option value="rating">Top rated</option><option value="discount">Biggest discount</option></select></label>
+        <label class="check-filter"><input id="stockFilter" type="checkbox"> In stock</label>
+        <label class="check-filter"><input id="ecoFilter" type="checkbox"> Eco-friendly</label>
+        <label class="check-filter"><input id="bestSellerFilter" type="checkbox"> Best seller</label>
+        <button class="filter-clear" id="clearFilters" type="button">Clear filters</button>
+        <span class="results-count" id="resultsCount" aria-live="polite"></span>
       </div>
       <div class="product-grid" id="productGrid"></div>
     </section>
 
+    <section class="section recommendation-hub" id="recommendations">
+      <div class="section-heading"><p class="eyebrow">Picked for you</p><h2>Smart Recommendations</h2></div>
+      <div id="recommendationRails"></div>
+    </section>
+
     <section class="section sugarcane-section" id="sugarcane-plates">
-      <div class="sugarcane-media">
+      <div class="sugarcane-media" data-preview-sku="ES-SGP-10">
         <img src="assets/plates.jpeg" alt="Eco Serve compostable disposable plates">
       </div>
       <div class="sugarcane-copy">
@@ -124,12 +153,12 @@
           <span>Sturdy for meals</span>
           <span>Bulk packs available</span>
         </div>
-        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20Sugarcane%20Pulp%20Plates." target="_blank" rel="noopener">Order Sugarcane Plates</a>
+        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20have%20a%20product%20enquiry%20about%20Sugarcane%20Pulp%20Plates." target="_blank" rel="noopener">Enquire about Sugarcane Plates</a>
       </div>
     </section>
 
     <section class="section sugarcane-section banana-leaf-section" id="banana-leaf-plates">
-      <div class="sugarcane-media">
+      <div class="sugarcane-media" data-preview-sku="ES-BLP-50">
         <img src="assets/product-banana-leaf-plates-packet.png" alt="Eco Serve banana leaf plates packet">
       </div>
       <div class="sugarcane-copy">
@@ -142,7 +171,7 @@
           <span>Festive presentation</span>
           <span>Bulk packs available</span>
         </div>
-        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20Banana%20Leaf%20Plates." target="_blank" rel="noopener">Order Banana Leaf Plates</a>
+        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20have%20a%20product%20enquiry%20about%20Banana%20Leaf%20Plates." target="_blank" rel="noopener">Enquire about Banana Leaf Plates</a>
       </div>
     </section>
 
@@ -193,7 +222,7 @@
         <p class="eyebrow">Express delivery desk</p>
         <h2>Need Party Supplies Urgently?</h2>
         <p>Get Your Order Delivered Within 10 Minutes</p>
-        <a class="btn primary" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20need%20party%20supplies%20urgently." target="_blank" rel="noopener">Order on WhatsApp</a>
+        <a class="btn primary" href="#featured">Shop express delivery</a>
       </div>
       <div class="banner-art" aria-label="Delivery bike and product packaging graphic">
         <div class="bike">🏍</div>
@@ -240,9 +269,9 @@
         </div>
 
         <div class="custom-product-grid">
-          <article class="custom-product-card"><img src="assets/cups.jpeg" alt="Custom branded paper water cups"><span>Paper Water Cups</span><strong>Logo + QR print</strong></article>
-          <article class="custom-product-card"><img src="assets/paper-cups-pack.jpeg" alt="Custom branded coffee cups"><span>Coffee Cups</span><strong>Cafe sleeve design</strong></article>
-          <article class="custom-product-card"><img src="assets/cups.jpeg" alt="Custom branded mocktail and cold drink cups"><span>Mocktail & Cold Drink Cups</span><strong>Vibrant color bands</strong></article>
+          <article class="custom-product-card"><img src="assets/product-water-cups-packet.png" alt="Custom branded paper water cups packet"><span>Paper Water Cups</span><strong>Logo + QR print</strong></article>
+          <article class="custom-product-card"><img src="assets/product-coffee-cups-packet.png" alt="Custom branded coffee cups packet"><span>Coffee Cups</span><strong>Cafe sleeve design</strong></article>
+          <article class="custom-product-card"><img src="assets/product-mocktail-cups-packet.png" alt="Custom branded mocktail and cold drink cups packet"><span>Mocktail & Cold Drink Cups</span><strong>Vibrant color bands</strong></article>
           <article class="custom-product-card"><img src="assets/heavy-duty-paper-plates-packet.png" alt="Custom branded paper plates"><span>Paper Plates</span><strong>Center logo print</strong></article>
           <article class="custom-product-card"><img src="assets/sugarcane-pulp-plates-packet.png" alt="Custom branded sugarcane bagasse plates"><span>Sugarcane Bagasse Plates</span><strong>Eco badge artwork</strong></article>
           <article class="custom-product-card"><img src="assets/product-banana-leaf-plates-packet.png" alt="Custom branded banana leaf plates"><span>Banana Leaf Plates</span><strong>Festive leaf finish</strong></article>
@@ -330,13 +359,40 @@
       <button class="icon-btn" id="closeCart" type="button" aria-label="Close cart">×</button>
     </div>
     <div id="cartItems" class="cart-items"></div>
+    <section class="saved-panel" id="savedPanel" hidden><strong>Saved for later</strong><div id="savedItems" class="cart-items"></div></section>
     <div class="cart-total">
       <span>Total</span>
       <strong id="cartTotal">₹0</strong>
     </div>
-    <a class="btn primary full" id="whatsappCheckout" href="https://wa.me/919999999999" target="_blank" rel="noopener">Checkout on WhatsApp</a>
+    <div class="checkout-tools">
+      <label>Delivery PIN code<div><input id="pincode" inputmode="numeric" maxlength="6" placeholder="Enter 6-digit PIN"><button id="checkDelivery" type="button">Check</button></div></label>
+      <p id="deliveryEstimate" class="meta" aria-live="polite">Free delivery above &#8377;499</p>
+      <label>Coupon<div><input id="couponCode" autocomplete="off" placeholder="Try ECO10"><button id="applyCoupon" type="button">Apply</button></div></label>
+      <p id="couponMessage" class="meta" aria-live="polite"></p>
+    </div>
+    <a class="btn primary full" id="checkoutButton" href="checkout.html">Proceed to Checkout</a>
   </aside>
   <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="compare-tray" id="compareTray" aria-hidden="true"><div><strong>Compare products</strong><span id="compareCount">0 of 4 selected</span></div><div id="compareMini" class="compare-mini"></div><button class="btn primary" id="openCompare" type="button">Compare now</button><button class="icon-btn" id="clearCompare" type="button" aria-label="Clear comparison">&times;</button></div>
+
+  <section class="app-modal" id="accountModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal="accountModal"></div><div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="accountTitle"><button class="modal-close" type="button" data-close-modal="accountModal" aria-label="Close">&times;</button><p class="eyebrow">Eco Serve account</p><h2 id="accountTitle">Welcome back</h2><div class="auth-tabs"><button class="active" type="button" data-auth-tab="login">Login</button><button type="button" data-auth-tab="register">Create account</button></div><form id="authForm" class="auth-form"><label>Mobile or email<input name="identity" required autocomplete="username" placeholder="name@example.com"></label><label>Password<input name="password" type="password" required minlength="6" autocomplete="current-password"></label><button class="btn primary full" type="submit">Continue securely</button><button class="google-button" type="button" id="googleLogin">G&nbsp; Continue with Google</button><button class="link-button" type="button" id="forgotPassword">Forgot password?</button></form><p class="security-note">Demo account UI. Connect Firebase/Auth.js and your OTP provider before production.</p></div></section>
+
+  <section class="app-modal" id="compareModal" aria-hidden="true"><div class="modal-backdrop" data-close-modal="compareModal"></div><div class="modal-card compare-card" role="dialog" aria-modal="true" aria-labelledby="compareTitle"><button class="modal-close" type="button" data-close-modal="compareModal" aria-label="Close">&times;</button><p class="eyebrow">Side-by-side</p><h2 id="compareTitle">Product comparison</h2><div id="compareTable" class="compare-table"></div></div></section>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <section class="image-viewer" id="imageViewer" aria-hidden="true">
+    <div class="image-viewer-backdrop" id="imageViewerBackdrop"></div>
+    <div class="image-viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="imageViewerTitle">
+      <div class="image-viewer-head">
+        <strong class="sr-only" id="imageViewerTitle">Product preview</strong>
+        <button class="icon-btn image-viewer-close" id="imageViewerClose" type="button" aria-label="Close product image preview">&times;</button>
+      </div>
+      <div class="image-viewer-stage" id="imageViewerStage">
+        <img id="imageViewerImage" src="" alt="" decoding="async">
+      </div>
+    </div>
+  </section>
 
   <section class="chatbot" id="ecoChatbot" aria-label="Eco Serve AI Assistant">
     <button class="chatbot-toggle" id="chatbotToggle" type="button" aria-expanded="false" aria-controls="chatbotPanel">
@@ -366,7 +422,7 @@
     </div>
   </section>
 
-  <a class="whatsapp-float" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20want%20to%20place%20an%20order." target="_blank" rel="noopener" aria-label="Order on WhatsApp">WhatsApp</a>
+  <a class="whatsapp-float" href="https://wa.me/919999999999?text=Hi%20Eco%20Serve%2C%20I%20need%20customer%20support." target="_blank" rel="noopener" aria-label="Contact Eco Serve customer support on WhatsApp">Support</a>
 
   <footer class="footer">
     <div>
